@@ -19,7 +19,7 @@ Use these skills when you need a fast audit for Core Web Vitals, WCAG accessibil
 
 ### GitHub Agent Skills
 
-Install all 43 skills with the GitHub CLI:
+Install all 45 skills with the GitHub CLI:
 
 ```bash
 gh skill install Quality-Max/free-qa-skills
@@ -38,7 +38,7 @@ See the [latest GitHub Agent Skills release](https://github.com/Quality-Max/free
 Install from skills.sh with the official skills CLI. This records the install correctly for the public skills directory.
 
 ```bash
-# Install all 43 QA skills
+# Install all 45 QA skills
 npx skills add Quality-Max/free-qa-skills
 
 # Or install one focused skill
@@ -63,7 +63,7 @@ Manual copying still works for local development, but `npx skills add` is the re
 
 ## Skills
 
-43 diagnostic skills across seven areas. They find problems and grade them, they don't change your code or site. The two naughty-string test skills submit test cases to live forms, so point them at a test or staging environment.
+45 diagnostic skills across seven areas. They find problems and grade them, they don't change your code or site. The two naughty-string test skills submit test cases to live forms, so point them at a test or staging environment.
 
 ### Web quality (browser automation)
 
@@ -102,13 +102,15 @@ Manual copying still works for local development, but `npx skills add` is the re
 | **complexity-hotspots** | Long functions, deep nesting, high cyclomatic complexity, god-files — ranked worst-first | `npx skills add Quality-Max/free-qa-skills/complexity-hotspots` |
 | **error-handling-audit** | Swallowed exceptions, bare catches, floating promises, missing timeouts/retries | `npx skills add Quality-Max/free-qa-skills/error-handling-audit` |
 
-### Test review (local repository — no MCP)
+### Test and release review (local repository or supplied evidence — no MCP)
 
 | Skill | What It Checks | Install |
 |-------|---------------|---------|
+| [Review pytest test selection (DiffProwl)](skills/diffprowl/SKILL.md) | DiffProwl selects tests affected by a code change. Check why the full suite ran, whether a smaller selection would miss failures and whether it saved time. | `npx skills add Quality-Max/free-qa-skills/diffprowl` |
 | **test-quality-review** | Assertion-free tests, weak assertions, skipped/only tests, over-mocking, missing edge cases | `npx skills add Quality-Max/free-qa-skills/test-quality-review` |
 | **script-quality-review** | Generated tests whose green run is a skip, a status-only 4xx, a missed case, an unknown route or selector, or a write with no undo | `npx skills add Quality-Max/free-qa-skills/script-quality-review` |
 | **flaky-selector-scan** | Brittle UI locators (nth-child, absolute XPath, generated classes) → stable role/data-test suggestions | `npx skills add Quality-Max/free-qa-skills/flaky-selector-scan` |
+| **production-verification-qm** | Active builds, worker readiness, migration visibility, regression coverage and monitoring gaps | `npx skills add Quality-Max/free-qa-skills/production-verification-qm` |
 
 ### Naughty strings (browser automation or local repository)
 
