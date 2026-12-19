@@ -45,15 +45,17 @@
       ]
     },
     {
-      "title": "Test Review",
-      "description": "Test-suite review skills for finding coverage gaps, weak tests, visual regressions, brittle UI selectors, and ineffective CI gates.",
+      "title": "Test and Release Review",
+      "description": "Review test quality and coverage gaps, brittle selectors, visual regressions, CI test gates and evidence that a release reached production.",
       "skills": [
+        "diffprowl",
         "test-quality-review",
         "test-coverage-gap",
         "script-quality-review",
         "flaky-selector-scan",
         "visual-regression-review",
-        "ci-test-gate-audit"
+        "ci-test-gate-audit",
+        "production-verification-qm"
       ]
     },
     {
@@ -63,6 +65,19 @@
         "mr-null",
         "scunthorpe-check",
         "invisible-ink"
+      ]
+    },
+    {
+      "title": "Local web and Playwright checks with 9lives",
+      "description": "Diagnose setup, plan Playwright checks, assess assertions, review results and inspect local previews.",
+      "skills": [
+        "9lives-doctor",
+        "9lives-plan",
+        "9lives-assess",
+        "9lives-results",
+        "9lives-isolation",
+        "9lives-scan",
+        "9lives-inspect"
       ]
     },
     {
