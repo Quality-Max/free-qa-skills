@@ -133,7 +133,9 @@ Inspired by the [Big List of Naughty Strings](https://github.com/minimaxir/big-l
 | **api-security-scan** | REST / OpenAPI — missing auth, broken object-level authorization (IDOR/BOLA), no rate limiting, verbose errors | `npx skills add Quality-Max/free-qa-skills/api-security-scan` |
 | **license-compliance-scan** | Dependency licenses vs. your project's — copyleft conflicts, AGPL, unknown/unlicensed packages | `npx skills add Quality-Max/free-qa-skills/license-compliance-scan` |
 
-### Local QA with [9lives](https://github.com/Quality-Max/9lives-runner)
+### Check web pages and Playwright tests locally with [9lives](https://github.com/Quality-Max/9lives-runner)
+
+9lives is a local command-line runner for Playwright. Its command is `9l`. Use it to check a page, review test code or understand saved test results. Start with the task you want to do, then choose the skill in the same row.
 
 Use the [install guide](https://github.com/Quality-Max/9lives-runner/blob/v0.10.4/docs/install.md) and [stable binaries](https://github.com/Quality-Max/9lives-runner/releases/latest). These skills work without a hosted account, API key or MCP server. Install the instructions separately from the runner.
 
@@ -141,15 +143,15 @@ Use the [install guide](https://github.com/Quality-Max/9lives-runner/blob/v0.10.
 npx skills add Quality-Max/free-qa-skills --skill 9lives-doctor 9lives-plan 9lives-assess 9lives-results 9lives-isolation 9lives-scan 9lives-inspect
 ```
 
-| Skill | Try asking |
-|---|---|
-| [9lives-doctor](skills/9lives-doctor/SKILL.md) | Why does 9l run work when scan fails? |
-| [9lives-plan](skills/9lives-plan/SKILL.md) | Which changed specs would 9l actually run? |
-| [9lives-assess](skills/9lives-assess/SKILL.md) | Does this passing test protect the checkout requirement? |
-| [9lives-results](skills/9lives-results/SKILL.md) | Did all required tests actually pass? |
-| [9lives-isolation](skills/9lives-isolation/SKILL.md) | Why did this case fail only when run with the suite? |
-| [9lives-scan](skills/9lives-scan/SKILL.md) | Check my local preview for page quality issues. |
-| [9lives-inspect](skills/9lives-inspect/SKILL.md) | Which locator should I use for the Save button on my local page? |
+| I want to… | Skill | Try asking |
+|---|---|---|
+| Diagnose Playwright setup | [9lives-doctor](skills/9lives-doctor/SKILL.md) | Why does 9l run work when scan fails? |
+| Preview which Playwright specs will run | [9lives-plan](skills/9lives-plan/SKILL.md) | Which changed specs would 9l actually run? |
+| Check whether assertions protect a requirement | [9lives-assess](skills/9lives-assess/SKILL.md) | Does this passing test protect the checkout requirement? |
+| Check what passed, failed or never ran | [9lives-results](skills/9lives-results/SKILL.md) | Did all required tests actually pass? |
+| Investigate tests that fail only in a suite | [9lives-isolation](skills/9lives-isolation/SKILL.md) | Why did this case fail only when run with the suite? |
+| Check a page for accessibility, SEO and speed | [9lives-scan](skills/9lives-scan/SKILL.md) | Check my local preview for page quality issues. |
+| Find stable Playwright locators | [9lives-inspect](skills/9lives-inspect/SKILL.md) | Which locator should I use for the Save button on my local page? |
 
 **Before a run**, start with doctor, plan and assess. **After a run**, use results and isolation with private receipts from your [existing Playwright workflow](https://github.com/Quality-Max/9lives-runner/blob/v0.10.4/docs/run-existing-project.md). Running tests can change application state, so the skills leave execution to your team.
 

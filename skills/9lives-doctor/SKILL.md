@@ -1,10 +1,10 @@
 ---
 name: 9lives-doctor
 description: >
-  Read-only. Diagnose local 9lives readiness, mismatched Playwright installations and missing Chromium builds before a test or page check.
+  Diagnose Playwright setup with 9lives, a local Playwright runner. Read-only.
 ---
 
-# 9lives — Diagnose local setup
+# Diagnose Playwright setup with 9lives
 
 ## Prerequisites
 

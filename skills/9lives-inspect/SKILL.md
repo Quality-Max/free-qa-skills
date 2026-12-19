@@ -1,10 +1,10 @@
 ---
 name: 9lives-inspect
 description: >
-  Read-only. Inspect a user-supplied page with 9lives to recommend accessible, stable Playwright locators without clicking or editing tests.
+  Find stable Playwright locators with 9lives, a local Playwright runner. Read-only.
 ---
 
-# 9lives — Choose resilient page locators
+# Find stable Playwright locators with 9lives
 
 ## Prerequisites
 

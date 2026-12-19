@@ -1,10 +1,10 @@
 ---
 name: 9lives-scan
 description: >
-  Read-only. Use 9lives with local Chromium to check a user-supplied preview for accessibility, SEO and page-load performance without a hosted service.
+  Check a page for accessibility, SEO and speed with 9lives, a local Playwright runner. Read-only.
 ---
 
-# 9lives — Check a local web page
+# Check a page for accessibility, SEO and speed with 9lives
 
 ## Prerequisites
 

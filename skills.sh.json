@@ -61,7 +61,7 @@
       ]
     },
     {
-      "title": "Local QA with 9lives",
+      "title": "Local web and Playwright checks with 9lives",
       "description": "Diagnose setup, plan Playwright checks, assess assertions, review results and inspect local previews.",
       "skills": [
         "9lives-doctor",

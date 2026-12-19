@@ -1,10 +1,10 @@
 ---
 name: 9lives-assess
 description: >
-  Read-only. Use local 9lives static assessment to review Playwright assertions, requirement mapping and analysis limits without executing specs.
+  Check whether assertions protect a requirement with 9lives, a local Playwright runner. Read-only.
 ---
 
-# 9lives — Review Playwright assertions
+# Check whether assertions protect a requirement with 9lives
 
 ## Prerequisites
 

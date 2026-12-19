@@ -1,10 +1,10 @@
 ---
 name: 9lives-plan
 description: >
-  Read-only. Preview which local Playwright specs 9lives plans to run, including skipped inputs and changed-file selection gaps.
+  Preview which Playwright specs will run with 9lives, a local Playwright runner. Read-only.
 ---
 
-# 9lives — Check test selection
+# Preview which Playwright specs will run with 9lives
 
 ## Prerequisites
 

@@ -1,10 +1,10 @@
 ---
 name: 9lives-isolation
 description: >
-  Read-only. Compare existing 9lives grouped and solo Playwright evidence to investigate flaky, order-sensitive or parallel-only failures.
+  Investigate tests that fail only in a suite with 9lives, a local Playwright runner. Read-only.
 ---
 
-# 9lives — Triage order-dependent failures
+# Investigate tests that fail only in a suite with 9lives
 
 ## Prerequisites
 

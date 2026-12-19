@@ -1,10 +1,10 @@
 ---
 name: 9lives-results
 description: >
-  Read-only. Interpret saved local 9lives run receipts, including incomplete runs, empty selections, retries and validated failures.
+  Check what passed, failed or never ran with 9lives, a local Playwright runner. Read-only.
 ---
 
-# 9lives — Read execution receipts
+# Check what passed, failed or never ran with 9lives
 
 ## Prerequisites
 
