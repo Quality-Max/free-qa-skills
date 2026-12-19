@@ -46,6 +46,7 @@
       "title": "Test Review",
       "description": "Test-suite review skills for finding weak tests and brittle UI selectors before they fail in CI.",
       "skills": [
+        "diffprowl",
         "test-quality-review",
         "script-quality-review",
         "flaky-selector-scan"
