@@ -4,11 +4,12 @@
   "groupings": [
     {
       "title": "Web Quality",
-      "description": "Browser-based QA skills for auditing user experience, accessibility, links, console errors, SEO, forms, localization, and HTTPS hygiene.",
+      "description": "Browser-based QA skills for auditing user experience, accessibility, links, console errors, SEO, forms, localization, cross-browser behavior, and HTTPS hygiene.",
       "skills": [
         "ui-ux-scan",
         "accessibility-check",
         "responsive-screenshots",
+        "cross-browser-check",
         "broken-link-scan",
         "console-error-scan",
         "seo-check",
@@ -31,10 +32,11 @@
     },
     {
       "title": "Code Review",
-      "description": "Repository review skills for evidence-backed audits, risky diffs, leaked secrets, dependency risk, dead code, complexity hotspots, and weak error handling.",
+      "description": "Repository review skills for evidence-backed audits, risky diffs, API contract drift, leaked secrets, dependency risk, dead code, complexity hotspots, and weak error handling.",
       "skills": [
         "evidence-code-audit",
         "diff-risk-review",
+        "api-contract-drift",
         "secret-scan",
         "dependency-audit",
         "dead-code-scan",
@@ -44,12 +46,15 @@
     },
     {
       "title": "Test and Release Review",
-      "description": "Review test quality, brittle selectors and evidence that a release reached production.",
+      "description": "Review test quality and coverage gaps, brittle selectors, visual regressions, CI test gates and evidence that a release reached production.",
       "skills": [
         "diffprowl",
         "test-quality-review",
+        "test-coverage-gap",
         "script-quality-review",
         "flaky-selector-scan",
+        "visual-regression-review",
+        "ci-test-gate-audit",
         "production-verification-qm"
       ]
     },
