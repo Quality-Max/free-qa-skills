@@ -19,7 +19,7 @@ Use these skills when you need a fast audit for Core Web Vitals, WCAG accessibil
 
 ### GitHub Agent Skills
 
-Install all 36 skills with the GitHub CLI:
+Install all 43 skills with the GitHub CLI:
 
 ```bash
 gh skill install Quality-Max/free-qa-skills
@@ -38,7 +38,7 @@ See the [latest GitHub Agent Skills release](https://github.com/Quality-Max/free
 Install from skills.sh with the official skills CLI. This records the install correctly for the public skills directory.
 
 ```bash
-# Install all 36 QA skills
+# Install all 43 QA skills
 npx skills add Quality-Max/free-qa-skills
 
 # Or install one focused skill
@@ -63,7 +63,7 @@ Manual copying still works for local development, but `npx skills add` is the re
 
 ## Skills
 
-36 diagnostic skills across six areas. They find problems and grade them, they don't change your code or site. The two naughty-string test skills submit test cases to live forms, so point them at a test or staging environment.
+43 diagnostic skills across seven areas. They find problems and grade them, they don't change your code or site. The two naughty-string test skills submit test cases to live forms, so point them at a test or staging environment.
 
 ### Web quality (browser automation)
 
@@ -132,6 +132,28 @@ Inspired by the [Big List of Naughty Strings](https://github.com/minimaxir/big-l
 | **iac-misconfig-scan** | Dockerfiles, Compose, Terraform, GitHub Actions — root containers, world-writable files, unpinned actions, hardcoded secrets | `npx skills add Quality-Max/free-qa-skills/iac-misconfig-scan` |
 | **api-security-scan** | REST / OpenAPI — missing auth, broken object-level authorization (IDOR/BOLA), no rate limiting, verbose errors | `npx skills add Quality-Max/free-qa-skills/api-security-scan` |
 | **license-compliance-scan** | Dependency licenses vs. your project's — copyleft conflicts, AGPL, unknown/unlicensed packages | `npx skills add Quality-Max/free-qa-skills/license-compliance-scan` |
+
+### Local QA with [9lives](https://github.com/Quality-Max/9lives-runner)
+
+Use the [install guide](https://github.com/Quality-Max/9lives-runner/blob/v0.10.4/docs/install.md) and [stable binaries](https://github.com/Quality-Max/9lives-runner/releases/latest). These skills work without a hosted account, API key or MCP server. Install the instructions separately from the runner.
+
+```sh
+npx skills add Quality-Max/free-qa-skills --skill 9lives-doctor 9lives-plan 9lives-assess 9lives-results 9lives-isolation 9lives-scan 9lives-inspect
+```
+
+| Skill | Try asking |
+|---|---|
+| [9lives-doctor](skills/9lives-doctor/SKILL.md) | Why does 9l run work when scan fails? |
+| [9lives-plan](skills/9lives-plan/SKILL.md) | Which changed specs would 9l actually run? |
+| [9lives-assess](skills/9lives-assess/SKILL.md) | Does this passing test protect the checkout requirement? |
+| [9lives-results](skills/9lives-results/SKILL.md) | Did all required tests actually pass? |
+| [9lives-isolation](skills/9lives-isolation/SKILL.md) | Why did this case fail only when run with the suite? |
+| [9lives-scan](skills/9lives-scan/SKILL.md) | Check my local preview for page quality issues. |
+| [9lives-inspect](skills/9lives-inspect/SKILL.md) | Which locator should I use for the Save button on my local page? |
+
+**Before a run**, start with doctor, plan and assess. **After a run**, use results and isolation with private receipts from your [existing Playwright workflow](https://github.com/Quality-Max/9lives-runner/blob/v0.10.4/docs/run-existing-project.md). Running tests can change application state, so the skills leave execution to your team.
+
+**For a local preview**, give scan or inspect an explicit loopback URL. Both use project Playwright and Chromium. Use synthetic pages with local assets for offline work. Page loads can request third-party resources. The [page check guide](https://github.com/Quality-Max/9lives-runner/blob/v0.10.4/docs/scan.md) lists supported checks.
 
 ## Security Pack
 
