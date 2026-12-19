@@ -46,6 +46,7 @@
       "title": "Test and Release Review",
       "description": "Review test quality, brittle selectors and evidence that a release reached production.",
       "skills": [
+        "diffprowl",
         "test-quality-review",
         "script-quality-review",
         "flaky-selector-scan",
