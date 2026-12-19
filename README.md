@@ -106,7 +106,7 @@ Manual copying still works for local development, but `npx skills add` is the re
 
 | Skill | What It Checks | Install |
 |-------|---------------|---------|
-| **diffprowl** | pytest selection, full-suite fallbacks, missed failures and timing claims from existing DiffProwl reports | `npx skills add Quality-Max/free-qa-skills/diffprowl` |
+| [Review pytest test selection (DiffProwl)](skills/diffprowl/SKILL.md) | DiffProwl selects tests affected by a code change. Check why the full suite ran, whether a smaller selection would miss failures and whether it saved time. | `npx skills add Quality-Max/free-qa-skills/diffprowl` |
 | **test-quality-review** | Assertion-free tests, weak assertions, skipped/only tests, over-mocking, missing edge cases | `npx skills add Quality-Max/free-qa-skills/test-quality-review` |
 | **script-quality-review** | Generated tests whose green run is a skip, a status-only 4xx, a missed case, an unknown route or selector, or a write with no undo | `npx skills add Quality-Max/free-qa-skills/script-quality-review` |
 | **flaky-selector-scan** | Brittle UI locators (nth-child, absolute XPath, generated classes) → stable role/data-test suggestions | `npx skills add Quality-Max/free-qa-skills/flaky-selector-scan` |

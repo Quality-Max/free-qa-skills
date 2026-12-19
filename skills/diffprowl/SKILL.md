@@ -1,12 +1,15 @@
 ---
 name: diffprowl
 description: >
-  Read-only review of DiffProwl pytest selection reports. Explain full-suite
+  Check whether running fewer pytest tests would miss failures. Review
+  existing DiffProwl reports in read-only mode. Explain full-suite
   fallbacks, check for missed failures against a full run, and assess historical
   replay or speedup claims using existing evidence.
 ---
 
-# DiffProwl test selection review
+# Check which pytest tests a change needs with DiffProwl
+
+[DiffProwl](https://github.com/Quality-Max/diffprowl) uses dependency information to select tests affected by a code change. This skill reviews its decisions. For example, if it picked 20 of 100 tests, would those 20 have caught every failure seen in the full run?
 
 ## Prerequisites
 
@@ -24,6 +27,7 @@ environment variables or raw logs.
 
 ## Trigger
 
+- "Could we run fewer pytest tests without missing this regression?"
 - "Why did DiffProwl select every pytest case?"
 - "Would the selected tests have caught this regression?"
 - "Does this replay demonstrate a real CI speedup?"
