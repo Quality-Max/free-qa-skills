@@ -13,7 +13,7 @@ Quick QA, accessibility, performance, security, SEO, privacy, and test-review sk
 
 Use these skills when you need a fast audit for Core Web Vitals, WCAG accessibility, broken links, responsive screenshots, console errors, security headers, cookies and trackers, mixed content, multi-ecosystem dependency and runtime risk, leaked secrets, flaky selectors, weak generated tests, dead code, API security, Railway exposure, IaC misconfigurations, LLM/agent app risk, naughty-string handling, wrongly rejected names and emails, invisible Unicode (Trojan Source), exploited-CVE monitoring, advisory triage, or a unified evidence-backed security audit.
 
-**Skill directories:** [skills.sh](https://www.skills.sh/quality-max/free-qa-skills), [Smithery](https://smithery.ai/console/skills), and [SkillMD](https://skillmd.com/u/ruslan-strazhnyk).
+**Skill directories:** [skills.sh](https://www.skills.sh/quality-max/free-qa-skills), [Smithery](https://smithery.ai/console/skills), and [SkillMD](https://skillmd.com/u/quality-max).
 
 ## Install
 
@@ -106,7 +106,7 @@ Manual copying still works for local development, but `npx skills add` is the re
 
 | Skill | What It Checks | Install |
 |-------|---------------|---------|
-| [Review pytest test selection (DiffProwl)](skills/diffprowl/SKILL.md) | DiffProwl selects tests affected by a code change. Check why the full suite ran, whether a smaller selection would miss failures and whether it saved time. | `npx skills add Quality-Max/free-qa-skills/diffprowl` |
+| **[diffprowl](skills/diffprowl/SKILL.md)** | Reviews pytest test selection by DiffProwl, which selects tests affected by a code change. Check why the full suite ran, whether a smaller selection would miss failures and whether it saved time. | `npx skills add Quality-Max/free-qa-skills/diffprowl` |
 | **test-quality-review** | Assertion-free tests, weak assertions, skipped/only tests, over-mocking, missing edge cases | `npx skills add Quality-Max/free-qa-skills/test-quality-review` |
 | **script-quality-review** | Generated tests whose green run is a skip, a status-only 4xx, a missed case, an unknown route or selector, or a write with no undo | `npx skills add Quality-Max/free-qa-skills/script-quality-review` |
 | **flaky-selector-scan** | Brittle UI locators (nth-child, absolute XPath, generated classes) → stable role/data-test suggestions | `npx skills add Quality-Max/free-qa-skills/flaky-selector-scan` |
