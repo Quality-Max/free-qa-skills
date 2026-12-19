@@ -63,6 +63,19 @@
       ]
     },
     {
+      "title": "Local web and Playwright checks with 9lives",
+      "description": "Diagnose setup, plan Playwright checks, assess assertions, review results and inspect local previews.",
+      "skills": [
+        "9lives-doctor",
+        "9lives-plan",
+        "9lives-assess",
+        "9lives-results",
+        "9lives-isolation",
+        "9lives-scan",
+        "9lives-inspect"
+      ]
+    },
+    {
       "title": "Security & Compliance",
       "description": "A unified read-only security pack for repositories and websites, current exploited vulnerabilities, Railway exposure, advisory applicability, LLM apps, APIs, infrastructure-as-code, and dependency licenses.",
       "skills": [
